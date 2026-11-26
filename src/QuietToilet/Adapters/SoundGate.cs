@@ -17,7 +17,6 @@ namespace QuietToilet.Adapters;
 internal static class SoundGate
 {
     // What each hook was doing when it failed; each is logged once, so a failure on every sound cannot flood the log.
-    private const string SilencingCachedSound = "muting a sound from the instance cache";
     private const string CheckingSound = "checking a sound";
 
     // Main thread only: FMOD play calls and plan changes all arrive on Unity's main thread, so neither map is locked.
@@ -41,7 +40,6 @@ internal static class SoundGate
             Patch(hooks, typeof(FmodManager), name, null, prefix: nameof(SkipIfMuted));
         }
 
-        Patch(hooks, typeof(FmodManager), "GetOrCreateInstance", null, postfix: nameof(SilenceIfMuted));
         Patch(hooks, typeof(RuntimeManager), "PlayOneShot", new[] { typeof(string), typeof(Vector3) }, prefix: nameof(SkipIfMuted));
         Patch(hooks, typeof(RuntimeManager), "PlayOneShotAttached", new[] { typeof(string), typeof(GameObject) }, prefix: nameof(SkipIfMuted));
     }
@@ -69,20 +67,6 @@ internal static class SoundGate
 
     /// <summary>Prefix for methods whose first argument is the event path. False skips the sound.</summary>
     private static bool SkipIfMuted(string __0, MethodBase __originalMethod) => !Judge(__0, __originalMethod.Name);
-
-    private static void SilenceIfMuted(FmodCache __result, string __0)
-    {
-        try
-        {
-            if (__result == null || !Judge(__0, "GetOrCreateInstance")) return;
-
-            __result.Instance.setVolume(0f);
-        }
-        catch (Exception ex)
-        {
-            _hooks?.Fail(SilencingCachedSound, ex);
-        }
-    }
 
     private static bool Judge(string? eventPath, string via)
     {

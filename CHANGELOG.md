@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.4
+
+- Does a little less work each time the game plays a sound.
+- Made for Survival Log 1.1.21671.
+
 ## 0.3.3
 
 - Now needs Exiled's Toolkit 0.19.0 or newer. Settings you change on the Mods screen always take effect right away.

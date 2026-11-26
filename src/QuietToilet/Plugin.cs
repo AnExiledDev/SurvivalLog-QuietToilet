@@ -19,7 +19,7 @@ namespace QuietToilet;
 public sealed class Plugin : BasePlugin
 {
     private const string Guid = "com.dev.survivallog.quiettoilet";
-    private const string Version = "0.3.3";
+    private const string Version = "0.3.4";
 
     /// <summary>Every launch logs every sound again, so past 1 MB the file is moved aside and started again.</summary>
     private const long MaxLogBytes = 1024 * 1024;
