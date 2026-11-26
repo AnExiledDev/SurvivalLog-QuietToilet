@@ -12,7 +12,7 @@ namespace QuietToilet.Adapters;
 /// <summary>
 /// Harmony hooks on every way the game starts a sound by event path. A muted sound never starts; one started
 /// through the instance cache gets its volume set to zero instead. Each hook swallows its own exceptions:
-/// a sound mod must never be the crash.
+/// a sound mod must never crash the game.
 /// </summary>
 internal static class SoundGate
 {

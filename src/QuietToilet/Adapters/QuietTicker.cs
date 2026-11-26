@@ -53,7 +53,7 @@ public sealed class QuietTicker : MonoBehaviour
         }
         else if (_polls >= MaxPolls)
         {
-            Log($"the game's action tables never settled after {MaxPolls} polls, muting by path keywords and ExtraEventPaths only");
+            Log($"the game's actions still had not loaded after {MaxPolls * PollSeconds:0} seconds, so only PathKeywords and ExtraEventPaths are muted");
             Finish();
         }
     }

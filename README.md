@@ -19,11 +19,11 @@ The mod finds toilet actions by their English and Chinese names, so it works wit
 
 ## How it works
 
-When the game finishes loading its tables, the mod looks for every action whose name contains one of the action keywords (`toilet`, plus the Chinese words for toilet and using the toilet). The sounds and voice lines of those actions are muted. If another action also uses one of those sounds, the mod leaves that sound alone, and the log says which actions share it.
+Once the game has loaded its actions, the mod looks for every action whose name contains one of the action keywords (`toilet`, plus the Chinese words for toilet and using the toilet). The sounds and voice lines of those actions are muted. If another action also uses one of those sounds, the mod leaves that sound alone, and the log says which actions share it.
 
 A shared sound you add to `ExtraEventPaths` yourself is muted anyway, and the log lists the other actions that go quiet with it. The main toilet sound is one of these. The game also plays it for two other toilet actions whose names don't have a toilet word in them, so it's in `ExtraEventPaths` by default.
 
-If the game's tables still haven't loaded after about two minutes, the mod only mutes by path keywords and your extra paths, and says so in the log.
+If the game's actions still haven't loaded after about two minutes, the mod only mutes by path keywords and your extra paths, and says so in the log.
 
 ## Known issues and limits
 
@@ -57,7 +57,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.quiettoilet.cfg`, created t
 
 Built against BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `===== Quiet Toilet 0.3.3 started`. Once a game has loaded, a line starting with `read ... actions and ... voices` shows how many toilet actions were found and which sounds are muted. The same lines are in `BepInEx\quiet-toilet.log`, which survives restarts. Once it passes 1 MB, it's moved to `quiet-toilet.log.1` and a new one starts. With `LogSoundsHeard` on, it also lists every sound the first time it plays.
+Check `BepInEx\LogOutput.log` for `===== Quiet Toilet 0.3.5 started`. Once a game has loaded, a line starting with `read ... actions and ... voices` shows how many toilet actions were found and which sounds are muted. The same lines are in `BepInEx\quiet-toilet.log`, which survives restarts. Once it passes 1 MB, it's moved to `quiet-toilet.log.1` and a new one starts. With `LogSoundsHeard` on, it also lists every sound the first time it plays.
 
 To mute a sound that still plays: set `LogSoundsHeard` to `true`, use the toilet in game, open `BepInEx\quiet-toilet.log`, find the event path logged at that moment (it looks like `event:/...`), and add it to `ExtraEventPaths`.
 
@@ -67,7 +67,7 @@ Found a bug or have an idea? Come say hi in the [unofficial modding Discord for 
 
 To reach me directly, message `exiled.dev` on Discord. You can find me in the [unofficial modding Discord](https://discord.gg/pDrQtqbZgb) and the [official Survival Log Discord](https://discord.gg/MZGg4gQAUe). I'm also on X as [@AnExiledDev](https://x.com/AnExiledDev).
 
-A Survival Log wiki with detailed documentation for all of my mods is coming soon.
+Check out my [Survival Log wiki](https://sldb.core-directive.com/en/) for items, crafting, maps and more.
 
 ## Build
 

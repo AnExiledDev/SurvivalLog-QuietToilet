@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.5
+
+- Clearer log message when the game takes too long to load its actions.
+- Made for Survival Log 1.1.21671.
+
 ## 0.3.4
 
 - Does a little less work each time the game plays a sound.
