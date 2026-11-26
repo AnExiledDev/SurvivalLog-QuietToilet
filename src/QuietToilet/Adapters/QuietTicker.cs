@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using ExiledToolkit.Kit;
 using QuietToilet.Core;
 using UnityEngine;
 
@@ -16,6 +17,13 @@ public sealed class QuietTicker : MonoBehaviour
     internal static IReadOnlyList<string> ActionKeywords = Array.Empty<string>();
     internal static IReadOnlyList<string> ExtraPaths = Array.Empty<string>();
     internal static Action<string> Log = _ => { };
+    private static readonly double LoadedAt = Clock.Now;
+
+    /// <summary>
+    /// Real seconds since the mod loaded, from the Toolkit clock. Counted from load so a float keeps its precision
+    /// however long the computer has been on.
+    /// </summary>
+    internal static float Now => (float)(Clock.Now - LoadedAt);
     private static QuietTicker? _current;
     private float _nextPoll;
     private int _polls;
@@ -42,9 +50,11 @@ public sealed class QuietTicker : MonoBehaviour
 
     private void Update()
     {
-        if (Time.unscaledTime < _nextPoll) return;
+        var now = Now;
 
-        _nextPoll = Time.unscaledTime + PollSeconds;
+        if (now < _nextPoll) return;
+
+        _nextPoll = now + PollSeconds;
         _polls++;
 
         if (TryAdopt())

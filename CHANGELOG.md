@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.6
+
+- Small speed up: the mod reads the time in a cheaper way.
+- Made for Survival Log 1.1.21671.
+
 ## 0.3.5
 
 - Clearer log message when the game takes too long to load its actions.
