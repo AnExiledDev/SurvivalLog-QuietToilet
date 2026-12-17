@@ -1,5 +1,5 @@
 Name: Quiet Toilet
-Summary: Mutes the toilet sound effects and the voice lines that come with them, so you stop hearing it every time someone goes. Every other sound plays as normal, even ones the game shares with the toilet. Nothing goes into your save, so remove it any time. If a toilet sound still gets through, the mod can list what it hears so you can mute it too. Needs Exiled's Toolkit.
+Summary: Mutes the toilet sound effects and the voice lines that come with them, so you stop hearing it every time someone goes. Every other sound plays as normal, even ones the game shares with the toilet. Nothing goes into your save, so remove it any time. If a toilet sound gets through, the mod can list it so you can mute it. Needs Exiled's Toolkit.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/1-save-safe.png[/img][/center]
@@ -25,7 +25,7 @@ A toilet sound the game also uses for another action still plays, unless you add
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.1.21671. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.2.24402. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 or newer, which applies settings changed on the Mod Manager's Mods screen without restarting the game. Quiet Toilet does not load without it.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.[/*]
@@ -76,7 +76,7 @@ Quiet Toilet 只改变你听到的声音，不会往存档里添加任何内容�
 
 [size=5]前置要求[/size]
 [list]
-[*]Survival Log 1.1.21671。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]Survival Log 1.2.24402。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 或更新版本，用于让在 Mod Manager 的「模组」界面改动的设置无需重启游戏即可生效。没有它，Quiet Toilet 无法加载。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。[/*]

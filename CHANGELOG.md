@@ -2,8 +2,9 @@
 
 ## 0.3.6
 
+- **Warning:** needs Exiled's Toolkit 0.19.0 or newer. Update the Toolkit first.
 - Small speed up: the mod reads the time in a cheaper way.
-- Made for Survival Log 1.1.21671.
+- Made for Survival Log 1.2.24402.
 
 ## 0.3.5
 
