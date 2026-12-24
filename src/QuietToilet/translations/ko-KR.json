@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "language": "ko-KR",
+  "name": "한국어",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "QuietToilet.about.Name": {
+      "en": "Quiet Toilet",
+      "zh": "安静厕所",
+      "text": "Quiet Toilet"
+    },
+    "QuietToilet.about.Description": {
+      "en": "Mutes the toilet sound effects and voice lines. Every other sound plays as normal.",
+      "zh": "静音上厕所的音效和角色语音，其他声音照常播放。",
+      "text": "화장실 효과음과 캐릭터 음성을 음소거합니다. 다른 소리는 모두 평소처럼 재생됩니다."
+    },
+    "QuietToilet.config.Diagnostics.LogSoundsHeard": {
+      "en": "When true, each sound is written to BepInEx/quiet-toilet.log the first time it plays, marked as muted or heard. Turn it on to find a toilet sound that still plays.",
+      "zh": "设为 true 时，每个声音第一次播放时都会写入 BepInEx/quiet-toilet.log，并注明已静音或未静音。想找出仍在播放的厕所声音时再打开。",
+      "text": "true로 설정하면 각 소리가 처음 재생될 때 음소거되었는지 들렸는지와 함께 BepInEx/quiet-toilet.log에 기록됩니다. 아직 들리는 화장실 소리를 찾을 때 켜세요."
+    },
+    "QuietToilet.config.Mute.ActionKeywords": {
+      "en": "Any action whose name contains one of these words counts as using the toilet. Its sound effects and character voice lines are muted, unless another action uses the same sound. Separate words with commas.",
+      "zh": "名称中含有以下任一词语的动作都算作上厕所，这些动作的音效和角色语音都会被静音，除非其他动作也使用同一个声音。多个词语用英文逗号分隔。",
+      "text": "이름에 이 단어 중 하나라도 들어 있는 행동은 화장실 사용으로 봅니다. 그 행동의 효과음과 캐릭터 음성은 음소거되며, 다른 행동도 같은 소리를 쓰는 경우는 제외됩니다. 단어는 쉼표로 구분합니다."
+    },
+    "QuietToilet.config.Mute.PathKeywords": {
+      "en": "Any sound whose event path contains one of these words is muted, wherever it plays. Separate words with commas.",
+      "zh": "事件路径中含有以下任一词语的声音，无论在哪里播放都会被静音。多个词语用英文逗号分隔。",
+      "text": "이벤트 경로에 이 단어 중 하나라도 들어 있는 소리는 어디서 재생되든 음소거됩니다. 단어는 쉼표로 구분합니다."
+    },
+    "QuietToilet.config.Mute.ExtraEventPaths": {
+      "en": "Exact sound event paths to mute as well, separated by commas. To find a path, set LogSoundsHeard to true, play the sound in game, then copy its path (it starts with event:/) from BepInEx/quiet-toilet.log.",
+      "zh": "额外要静音的完整声音事件路径，用英文逗号分隔。查找方法：把 LogSoundsHeard 设为 true，在游戏中让这个声音播放一次，然后从 BepInEx/quiet-toilet.log 中复制它的路径（以 event:/ 开头）。",
+      "text": "추가로 음소거할 소리의 정확한 이벤트 경로입니다. 쉼표로 구분합니다. 경로를 찾으려면 LogSoundsHeard를 true로 설정하고 게임에서 그 소리를 재생한 다음, BepInEx/quiet-toilet.log에서 경로(event:/로 시작)를 복사하세요."
+    }
+  }
+}

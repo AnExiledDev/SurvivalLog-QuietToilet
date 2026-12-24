@@ -15,7 +15,7 @@ Quiet Toilet mutes the toilet sounds and the voice lines that go with them, so y
 [/list]
 Quiet Toilet only changes what you hear. It adds nothing to your save and does not edit game files. You can remove it at any time.
 
-Works in English and Chinese.
+Works in English and Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's Language setting.
 
 [size=5]Known issues[/size]
 A toilet sound the game also uses for another action still plays, unless you add it in the config. The main toilet sound is already added by default. Turn on [font=Courier New]LogSoundsHeard[/font] in the config and the mod writes every sound it hears to [font=Courier New]BepInEx\quiet-toilet.log[/font], so you can find that sound and add it in the config.
@@ -25,7 +25,7 @@ A toilet sound the game also uses for another action still plays, unless you add
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.2.24402. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.2.24806. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 or newer, which applies settings changed on the Mod Manager's Mods screen without restarting the game. Quiet Toilet does not load without it.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.[/*]
@@ -67,7 +67,7 @@ Quiet Toilet 会把上厕所的音效和随之而来的角色语音静音，不�
 [/list]
 Quiet Toilet 只改变你听到的声音，不会往存档里添加任何内容，也不会修改游戏文件，随时可以移除。
 
-支持英文和中文。
+支持英文和中文。在 Mod Manager 的「模组」界面，设置支持英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。
 
 [size=5]已知问题[/size]
 游戏同时用于其他动作的厕所音效仍会播放，除非你把它加到配置里。上厕所的主要音效默认已经加进去了。在配置中打开 [font=Courier New]LogSoundsHeard[/font] 后，模组会把听到的每个声音写入 [font=Courier New]BepInEx\quiet-toilet.log[/font]，你可以从中找到这个声音并把它加到配置里。
@@ -76,7 +76,7 @@ Quiet Toilet 只改变你听到的声音，不会往存档里添加任何内容�
 
 [size=5]前置要求[/size]
 [list]
-[*]Survival Log 1.2.24402。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]Survival Log 1.2.24806。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 或更新版本，用于让在 Mod Manager 的「模组」界面改动的设置无需重启游戏即可生效。没有它，Quiet Toilet 无法加载。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。[/*]

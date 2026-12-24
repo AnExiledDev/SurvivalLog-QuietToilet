@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "language": "fr-FR",
+  "name": "Français",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "QuietToilet.about.Name": {
+      "en": "Quiet Toilet",
+      "zh": "安静厕所",
+      "text": "Quiet Toilet"
+    },
+    "QuietToilet.about.Description": {
+      "en": "Mutes the toilet sound effects and voice lines. Every other sound plays as normal.",
+      "zh": "静音上厕所的音效和角色语音，其他声音照常播放。",
+      "text": "Coupe les bruitages des toilettes et les répliques des personnages qui vont avec. Tous les autres sons sont joués comme d'habitude."
+    },
+    "QuietToilet.config.Diagnostics.LogSoundsHeard": {
+      "en": "When true, each sound is written to BepInEx/quiet-toilet.log the first time it plays, marked as muted or heard. Turn it on to find a toilet sound that still plays.",
+      "zh": "设为 true 时，每个声音第一次播放时都会写入 BepInEx/quiet-toilet.log，并注明已静音或未静音。想找出仍在播放的厕所声音时再打开。",
+      "text": "Si la valeur est true, chaque son est noté dans BepInEx/quiet-toilet.log la première fois qu'il est joué, avec la mention coupé ou entendu. Activez ce réglage pour trouver un son de toilettes que vous entendez encore."
+    },
+    "QuietToilet.config.Mute.ActionKeywords": {
+      "en": "Any action whose name contains one of these words counts as using the toilet. Its sound effects and character voice lines are muted, unless another action uses the same sound. Separate words with commas.",
+      "zh": "名称中含有以下任一词语的动作都算作上厕所，这些动作的音效和角色语音都会被静音，除非其他动作也使用同一个声音。多个词语用英文逗号分隔。",
+      "text": "Toute action dont le nom contient l'un de ces mots compte comme un passage aux toilettes. Ses bruitages et les répliques des personnages sont coupés, sauf si une autre action utilise le même son. Séparez les mots par des virgules."
+    },
+    "QuietToilet.config.Mute.PathKeywords": {
+      "en": "Any sound whose event path contains one of these words is muted, wherever it plays. Separate words with commas.",
+      "zh": "事件路径中含有以下任一词语的声音，无论在哪里播放都会被静音。多个词语用英文逗号分隔。",
+      "text": "Tout son dont le chemin d'événement contient l'un de ces mots est coupé, où qu'il soit joué. Séparez les mots par des virgules."
+    },
+    "QuietToilet.config.Mute.ExtraEventPaths": {
+      "en": "Exact sound event paths to mute as well, separated by commas. To find a path, set LogSoundsHeard to true, play the sound in game, then copy its path (it starts with event:/) from BepInEx/quiet-toilet.log.",
+      "zh": "额外要静音的完整声音事件路径，用英文逗号分隔。查找方法：把 LogSoundsHeard 设为 true，在游戏中让这个声音播放一次，然后从 BepInEx/quiet-toilet.log 中复制它的路径（以 event:/ 开头）。",
+      "text": "Chemins d'événement exacts d'autres sons à couper, séparés par des virgules. Pour trouver un chemin, réglez LogSoundsHeard sur true, faites jouer le son en jeu, puis copiez son chemin (il commence par event:/) depuis BepInEx/quiet-toilet.log."
+    }
+  }
+}
